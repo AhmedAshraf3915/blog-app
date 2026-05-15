@@ -1,0 +1,232 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Exploring Modern React news",
+      "description": "Learn the fundamentals of modern React including hooks, components, props, state management, and reusable UI architecture.",
+      "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee",
+      "author": "",
+      "userEmail": "ahmed@gmail.com"
+    },
+    {
+      "id": 2,
+      "title": "Traveling Through Egypt",
+      "description": "A complete guide to the best places to visit in Egypt including Cairo, Luxor, Aswan, and the Red Sea.",
+      "image": "https://images.unsplash.com/photo-1572252009286-268acec5ca0a",
+      "author": "Sara Mohamed",
+      "userEmail": "sara@gmail.com"
+    },
+    {
+      "id": 3,
+      "title": "Understanding JavaScript Closures",
+      "description": "Closures are one of the most powerful concepts in JavaScript. This article explains them in a simple and practical way.",
+      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4",
+      "author": "Mostafa Ali",
+      "userEmail": "mostafa@gmail.com"
+    },
+    {
+      "id": 4,
+      "title": "Top 10 VS Code Extensions",
+      "description": "Boost your productivity with the best VS Code extensions for web developers and React engineers.",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c",
+      "author": "Mona Ibrahim",
+      "userEmail": "mona@gmail.com"
+    },
+    {
+      "id": 5,
+      "title": "Building REST APIs with Node.js",
+      "description": "Create scalable and maintainable backend applications using Express.js and Node.js.",
+      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31",
+      "author": "Khaled Hassan",
+      "userEmail": "khaled@gmail.com"
+    },
+    {
+      "id": 6,
+      "title": "CSS Flexbox Complete Guide",
+      "description": "Master Flexbox layout with practical examples and responsive design techniques.",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+      "author": "Nour Tarek",
+      "userEmail": "nour@gmail.com"
+    },
+    {
+      "id": 7,
+      "title": "Why TailwindCSS is Popular",
+      "description": "Discover why developers are switching to utility-first CSS frameworks like TailwindCSS.",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+      "author": "Youssef Adel",
+      "userEmail": "youssef@gmail.com"
+    },
+    {
+      "id": 8,
+      "title": "React Router Explained",
+      "description": "Understand routing in React applications using React Router DOM and dynamic routes.",
+      "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6",
+      "author": "Ali Mahmoud",
+      "userEmail": "ali@gmail.com"
+    },
+    {
+      "id": 9,
+      "title": "MongoDB for Beginners",
+      "description": "Start using MongoDB with collections, documents, CRUD operations, and schema design.",
+      "image": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d",
+      "author": "Hana Sameh",
+      "userEmail": "hana@gmail.com"
+    },
+    {
+      "id": 10,
+      "title": "Improve UI/UX Design Skills",
+      "description": "Simple UI/UX principles that can dramatically improve your website and application design.",
+      "image": "https://images.unsplash.com/photo-1522542550221-31fd19575a2d",
+      "author": "Omar Fathy",
+      "userEmail": "omar@gmail.com"
+    },
+    {
+      "id": 11,
+      "title": "Introduction to TypeScript",
+      "description": "Learn how TypeScript improves JavaScript development with types, interfaces, and better tooling.",
+      "image": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8",
+      "author": "Laila Ahmed",
+      "userEmail": "laila@gmail.com"
+    },
+    {
+      "id": 12,
+      "title": "Clean Code Principles",
+      "description": "Write maintainable and readable code by following clean code principles and best practices.",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97",
+      "author": "Mahmoud Adel",
+      "userEmail": "mahmoud@gmail.com"
+    },
+    {
+      "id": 13,
+      "title": "Frontend vs Backend Development",
+      "description": "Understand the differences between frontend and backend development and how they work together.",
+      "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998",
+      "author": "Fatma Hassan",
+      "userEmail": "fatma@gmail.com"
+    },
+    {
+      "id": 14,
+      "title": "Learning Git and GitHub",
+      "description": "Everything you need to know about version control, repositories, commits, branches, and pull requests.",
+      "image": "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb",
+      "author": "Karim Essam",
+      "userEmail": "karim@gmail.com"
+    },
+    {
+      "id": 15,
+      "title": "Deploying React Applications",
+      "description": "Learn how to deploy React applications using Vercel, Netlify, and GitHub Pages.",
+      "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd",
+      "author": "Salma Wael",
+      "userEmail": "salma@gmail.com"
+    },
+    {
+      "id": 16,
+      "title": "Mastering Responsive Design",
+      "description": "Build responsive websites that look perfect on mobile, tablet, and desktop screens.",
+      "image": "https://images.unsplash.com/photo-1496171367470-9ed9a91ea931",
+      "author": "Hossam Adel",
+      "userEmail": "hossam@gmail.com"
+    },
+    {
+      "id": 17,
+      "title": "The Future of Artificial Intelligence",
+      "description": "Explore how AI is transforming industries including healthcare, education, and software engineering.",
+      "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e",
+      "author": "Nada Tarek",
+      "userEmail": "nada@gmail.com"
+    },
+    {
+      "id": 18,
+      "title": "Using APIs in React",
+      "description": "Fetch and display data in React applications using Axios and asynchronous JavaScript.",
+      "image": "https://images.unsplash.com/photo-1516321497487-e288fb19713f",
+      "author": "Amr Mohamed",
+      "userEmail": "amr@gmail.com"
+    },
+    {
+      "id": 19,
+      "title": "Best Practices for Web Security",
+      "description": "Protect your applications against common vulnerabilities such as XSS and SQL Injection.",
+      "image": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87",
+      "author": "Reem Adel",
+      "userEmail": "reem@gmail.com"
+    },
+    {
+      "id": 20,
+      "title": "Introduction to Next.js",
+      "description": "Learn server-side rendering, routing, layouts, and API routes with Next.js.",
+      "image": "https://images.unsplash.com/photo-1516259762381-22954d7d3ad2",
+      "author": "Ziad Hassan",
+      "userEmail": "ziad@gmail.com"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Ahmed Ashraf",
+      "email": "ahmed@gmail.com",
+      "password": "password123"
+    },
+    {
+      "id": 2,
+      "name": "Sara Mohamed",
+      "email": "sara@gmail.com",
+      "password": "password123"
+    },
+    {
+      "id": 3,
+      "name": "Mostafa Ali",
+      "email": "mostafa@gmail.com",
+      "password": "password123"
+    },
+    {
+      "id": 4,
+      "name": "Mona Ibrahim",
+      "email": "mona@gmail.com",
+      "password": "password123"
+    },
+    {
+      "id": 5,
+      "name": "Khaled Hassan",
+      "email": "khaled@gmail.com",
+      "password": "password123"
+    },
+    {
+      "id": 6,
+      "name": "Nour Tarek",
+      "email": "nour@gmail.com",
+      "password": "password123"
+    },
+    {
+      "id": 7,
+      "name": "Youssef Adel",
+      "email": "youssef@gmail.com",
+      "password": "password123"
+    },
+    {
+      "id": 8,
+      "name": "Ali Mahmoud",
+      "email": "ali@gmail.com",
+      "password": "password123"
+    },
+    {
+      "id": 9,
+      "name": "Hana Sameh",
+      "email": "hana@gmail.com",
+      "password": "password123"
+    },
+    {
+      "id": 10,
+      "name": "Omar Fathy",
+      "email": "omar@gmail.com",
+      "password": "password123"
+    },
+    {
+      "id": 11,
+      "name": "tamer ahmed",
+      "email": "tamer@gmail.com",
+      "password": "tamer123"
+    }
+  ]
+}

@@ -1,25 +1,12 @@
 import { Routes, Route, Navigate } from "react-router-dom";
-import { useEffect, useState } from "react";
 import Home from "./pages/Home";
 import Auth from "./pages/Auth";
 import AddPost from "./pages/AddPost";
+import PostDetail from "./pages/PostDetail";
 import { useAuth } from "./contexts/AuthContext";
 
 function App() {
   const { user } = useAuth();
-  const [isLoading, setIsLoading] = useState(true);
-
-  useEffect(() => {
-    setIsLoading(false);
-  }, []);
-
-  if (isLoading) {
-    return (
-      <div className="flex items-center justify-center min-h-screen">
-        Loading...
-      </div>
-    );
-  }
 
   return (
     <Routes>
@@ -38,6 +25,10 @@ function App() {
       <Route
         path="/edit-post/:id"
         element={user ? <AddPost /> : <Navigate to="/auth" replace />}
+      />
+      <Route
+        path="/posts/:id"
+        element={user ? <PostDetail /> : <Navigate to="/auth" replace />}
       />
     </Routes>
   );

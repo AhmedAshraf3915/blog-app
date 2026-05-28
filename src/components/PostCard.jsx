@@ -1,51 +1,91 @@
 import { Link } from "react-router-dom";
 import { useAuth } from "../contexts/AuthContext";
 import api from "../services/api";
+import { useState } from "react";
 
 function PostCard({ post, getPosts }) {
   const { user } = useAuth();
+  const [deleting, setDeleting] = useState(false);
+  const isOwner = !!(
+    user?.email &&
+    post?.userEmail &&
+    user.email.toLowerCase().trim() === post.userEmail.toLowerCase().trim()
+  );
 
   const removePost = async () => {
-    await api.delete(`/posts/${post.id}`);
-    getPosts();
+    if (!window.confirm("Delete this post? This action cannot be undone.")) {
+      return;
+    }
+
+    try {
+      setDeleting(true);
+      await api.delete(`/posts/${post.id}`);
+      getPosts();
+    } catch {
+      alert("Failed to delete post");
+    } finally {
+      setDeleting(false);
+    }
   };
 
   return (
-    <div className="border-2 border-gray-300 rounded-2xl p-8 flex gap-10 bg-white">
+    <article className="card flex h-full flex-col overflow-hidden p-0 hover-lift">
       <img
         src={post.image}
-        alt=""
-        className="w-52 h-52 object-cover rounded-lg"
+        alt={post.title || "Post image"}
+        className="h-56 w-full object-cover"
+        onError={(e) => {
+          e.currentTarget.src = "/placeholder.png";
+        }}
       />
 
-      <div className="flex-1">
-        <h2 className="text-5xl font-bold mb-5">{post.title}</h2>
+      <div className="flex flex-1 flex-col p-6">
+        <div className="mb-3 flex items-center gap-2 text-sm muted">
+          <span className="h-2 w-2 rounded-full bg-[var(--accent)]"></span>
+          <span>{post.author}</span>
+        </div>
 
-        <div className="w-full h-[2px] bg-gray-300 mb-6"></div>
+        <h2 className="mb-3 text-2xl font-bold leading-tight text-[var(--primary)]">
+          <Link to={`/posts/${post.id}`} className="hover:text-[var(--accent)]">
+            {post.title}
+          </Link>
+        </h2>
 
-        <p className="text-3xl text-gray-600 mb-5">{post.description}</p>
+        <p className="muted mb-6 line-clamp-3 text-base leading-7">
+          {post.description}
+        </p>
 
-        <h3 className="text-2xl text-gray-500 mb-6">✍️ {post.author}</h3>
+        <div className="mt-auto flex flex-col gap-3 border-t border-[var(--border)] pt-4 sm:flex-row sm:items-center sm:justify-between">
+          <Link
+            to={`/posts/${post.id}`}
+            className="link-underline w-fit font-semibold text-[var(--primary)]"
+          >
+            Read more
+          </Link>
 
-        {user?.email === post.userEmail && (
-          <div className="flex gap-4">
-            <Link
-              to={`/edit-post/${post.id}`}
-              className="bg-blue-500 text-white px-5 py-2 rounded-lg"
-            >
-              Edit
-            </Link>
+          <div className="flex flex-wrap items-center gap-3">
+            {isOwner && (
+              <>
+                <Link
+                  to={`/edit-post/${post.id}`}
+                  className="btn btn-secondary px-3 py-2 text-sm"
+                >
+                  Edit
+                </Link>
 
-            <button
-              onClick={removePost}
-              className="bg-red-500 text-white px-5 py-2 rounded-lg"
-            >
-              Remove
-            </button>
+                <button
+                  onClick={removePost}
+                  disabled={deleting}
+                  className="btn btn-danger px-3 py-2 text-sm disabled:opacity-50"
+                >
+                  {deleting ? "Deleting..." : "Remove"}
+                </button>
+              </>
+            )}
           </div>
-        )}
+        </div>
       </div>
-    </div>
+    </article>
   );
 }
 

@@ -57,20 +57,25 @@ function AddPost() {
   };
 
   return (
-    <div className="min-h-screen flex justify-center items-center px-5">
-      <div className="border-2 border-gray-300 rounded-2xl p-10 w-[700px] bg-white">
-        <h1 className="text-6xl font-bold text-center mb-10">
-          {id ? "Edit Post" : "New Post"}
-        </h1>
+    <main className="container-max min-h-screen py-10">
+      <div className="mx-auto w-full max-w-3xl">
+        <div className="mb-6">
+          <p className="eyebrow mb-3">{id ? "Update story" : "New story"}</p>
+          <h1 className="text-4xl font-bold tracking-tight text-[var(--primary)]">
+            {id ? "Edit your post" : "Create a polished post"}
+          </h1>
+        </div>
 
-        <form onSubmit={submitHandler} className="flex flex-col gap-6">
+        <div className="card">
+
+        <form onSubmit={submitHandler} className="flex flex-col gap-4">
           <input
             type="text"
             name="title"
             placeholder="Title"
             value={formData.title}
             onChange={handleChange}
-            className="border-2 border-gray-300 p-4 rounded-xl text-2xl"
+            className="field text-lg"
           />
 
           <textarea
@@ -78,7 +83,7 @@ function AddPost() {
             placeholder="Description"
             value={formData.description}
             onChange={handleChange}
-            className="border-2 border-gray-300 p-4 rounded-xl text-2xl h-40 resize-none"
+            className="field h-48 resize-none text-lg leading-7"
           ></textarea>
 
           <input
@@ -87,18 +92,25 @@ function AddPost() {
             placeholder="Image URL"
             value={formData.image}
             onChange={handleChange}
-            className="border-2 border-gray-300 p-4 rounded-xl text-2xl"
+            className="field text-lg"
           />
 
-          <button
-            type="submit"
-            className="bg-gray-200 text-3xl font-bold py-3 rounded-xl mt-6"
-          >
-            {id ? "Update Post" : "Add Post"}
-          </button>
+          <div className="mt-2 flex flex-col-reverse gap-3 sm:flex-row sm:justify-end">
+            <button
+              type="button"
+              onClick={() => navigate(-1)}
+              className="btn btn-secondary justify-center"
+            >
+              Cancel
+            </button>
+            <button type="submit" className="btn btn-primary justify-center">
+              {id ? "Update Post" : "Add Post"}
+            </button>
+          </div>
         </form>
+        </div>
       </div>
-    </div>
+    </main>
   );
 }
 

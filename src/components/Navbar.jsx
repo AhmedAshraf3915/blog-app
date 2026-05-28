@@ -11,28 +11,43 @@ function Navbar() {
   };
 
   return (
-    <div className="flex justify-between items-center mb-10">
-      <h1 className="text-6xl font-bold">Blog</h1>
-
-      {user ? (
-        <div className="flex items-center gap-8">
-          <h2 className="text-3xl font-semibold">Hi {user.name}</h2>
-          <button
-            onClick={handleLogout}
-            className="border-2 border-red-500 text-red-500 px-6 py-2 rounded-lg text-xl font-semibold hover:bg-red-500 hover:text-white transition"
-          >
-            Logout
-          </button>
+    <header className="mb-8">
+      <div className="card flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex items-center gap-4">
+          <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-[var(--primary)] text-2xl font-bold text-white shadow-lg shadow-emerald-950/10">
+            B
+          </div>
+          <div>
+            <Link to="/" className="text-3xl font-bold tracking-tight text-[var(--primary)]">
+              Blog
+            </Link>
+            <p className="muted text-sm">Stories, ideas, and notes</p>
+          </div>
         </div>
-      ) : (
-        <Link
-          to="/auth"
-          className="border-2 border-gray-400 px-8 py-4 rounded-xl text-3xl font-semibold"
-        >
-          Login/Register
-        </Link>
-      )}
-    </div>
+
+        <div className="w-full sm:w-auto">
+          {user ? (
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
+              <div className="text-left sm:text-right">
+                <div className="text-base font-semibold text-[var(--primary)]">{user.name}</div>
+                <div className="muted text-sm">{user.email}</div>
+              </div>
+              <button
+                onClick={handleLogout}
+                aria-label="Logout"
+                className="btn btn-secondary justify-center"
+              >
+                Logout
+              </button>
+            </div>
+          ) : (
+            <Link to="/auth" className="btn btn-primary justify-center">
+              Login / Register
+            </Link>
+          )}
+        </div>
+      </div>
+    </header>
   );
 }
 
